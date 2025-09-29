@@ -1,0 +1,14 @@
+Sept 29, 2025 10:51:37 AM com.astro.schedule.Main main
+INFO: Astronaut Schedule Organizer starting...
+Sept 29, 2025 10:53:00 AM com.astro.schedule.ScheduleManager addTask
+INFO: Task added: morning session
+Sept 29, 2025 10:53:36 AM com.astro.schedule.ScheduleManager addTask
+INFO: Task added: training
+Sept 29, 2025 10:54:05 AM com.astro.schedule.ScheduleManager removeTask
+INFO: Task removed: morning session
+Sept 29, 2025 10:56:24 AM com.astro.schedule.ScheduleManager markTaskCompleted
+INFO: Task marked completed: training
+Sept 29, 2025 10:58:35 AM com.astro.schedule.ScheduleManager updateTask
+INFO: Task updated: training -> practice
+Sept 29, 2025 10:58:49 AM com.astro.schedule.Main main
+INFO: Exiting application...
